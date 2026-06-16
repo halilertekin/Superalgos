@@ -27,8 +27,8 @@
     "@discordjs/rest": "^0.1.0-canary.0",
     "@octokit/rest": "^18.12.0",
     "@reduxjs/toolkit": "^1.6.2",
-    "@slack/web-api": "^6.5.1",
-    "axios": "^0.24.0",
+    "@slack/web-api": "^6.13.0",
+    "axios": "^1.18.0",
     "ccxt": "^1.61.93",
     "child_process": "^1.0.2",
     "discord-api-types": "^0.25.2",
@@ -38,28 +38,28 @@
     "electron-updater": "^4.6.1",
     "ethereumjs-common": "^1.5.2",
     "ethereumjs-tx": "^2.1.2",
-    "ethers": "^5.5.3",
+    "ethers": "^5.8.0",
     "http": "0.0.1-security",
     "https": "^1.0.0",
     "ip": "^1.1.5",
-    "jest": "^27.5.0",
+    "jest": "^30.4.2",
     "lookpath": "^1.2.2",
     "node-fetch": "^2.6.6",
     "open": "^8.4.0",
     "path": "^0.12.7",
-    "simple-git": "^2.47.0",
+    "simple-git": "^3.36.0",
     "telegraf": "^4.4.2",
     "twitter-api-v2": "^1.7.1",
     "util": "^0.12.4",
-    "web3": "^1.6.1",
-    "workbox-webpack-plugin": "5.1.4",
-    "ws": "^8.4.0"
+    "web3": "^4.16.0",
+    "workbox-webpack-plugin": "7.4.1",
+    "ws": "^8.21.0"
   },
   "optionalDependencies": {
     "@tensorflow/tfjs-node": "^2.8.6"
   },
   "devDependencies": {
-    "electron": "^15.1.0",
+    "electron": "^39.8.5",
     "electron-builder": "^22.14.5"
   },
   "jest": {
